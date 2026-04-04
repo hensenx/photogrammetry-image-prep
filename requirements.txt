@@ -1,0 +1,6 @@
+rawpy
+imageio
+numpy
+Pillow
+imagehash
+opencv-python-headless

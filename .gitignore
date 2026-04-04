@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# App cache files (per-folder, not source)
+.imgprep_cache.json
+.imgprep_thumbs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
